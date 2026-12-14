@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-fitness?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-98-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-108-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-fitness?color=blue)](https://github.com/abordage/awesome-fitness/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-135,652-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-140,691-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-fitness)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -50,6 +50,7 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - Private workout tracker [LibreFitOrg/LibreFit](https://github.com/LibreFitOrg/LibreFit) ☆`261`
 - Workout journal with progressive overload plans [Iamlooker/Kenko](https://github.com/Iamlooker/Kenko) ☆`231`
 - Workout log for weightlifting [TraceApps/lifttrace](https://github.com/TraceApps/lifttrace) ☆`135`
+- Logs workouts, meals, and body trends [Townzc/liftcut-tracker](https://github.com/Townzc/liftcut-tracker) ☆`90`
 - Phone tracker for cycling, running, and strength [msimms/OpenWorkoutTracker](https://github.com/msimms/OpenWorkoutTracker) ☆`87`
 - Gym tracker with Wear OS workouts [alessioGalatolo/PerfectGymCoach](https://github.com/alessioGalatolo/PerfectGymCoach) ☆`68`
 ## Training Plans
@@ -123,6 +124,7 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - Local app for WHOOP and Polar Loop straps [OpenStrap/edge](https://github.com/OpenStrap/edge) ☆`1,089`
 - Imports Huawei Health activities into Strava [CTHRU/Hitrava](https://github.com/CTHRU/Hitrava) ☆`441`
 - REST bridge over Android Health Connect [ShuchirJ/HCGateway](https://github.com/ShuchirJ/HCGateway) ☆`420`
+- Exports Health Connect data to a webhook [owen282000/life-dashboard-companion-app](https://github.com/owen282000/life-dashboard-companion-app) ☆`138`
 - Self-hosted aggregator for health platforms [soma-intelligence/open-health-sync](https://github.com/soma-intelligence/open-health-sync) ☆`88`
 ## Heart Rate & Sensors
 
@@ -138,7 +140,7 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 
 - Weight and body metrics with Bluetooth scales [oliexdev/openScale](https://github.com/oliexdev/openScale) ☆`2,730`
 - Syncs Withings weight and blood pressure [jaroslawhartman/withings-sync](https://github.com/jaroslawhartman/withings-sync) ☆`704`
-- Calculates body composition from scale readings [dckiller51/bodymiscale](https://github.com/dckiller51/bodymiscale) ☆`356`
+- Calculates body composition from scale readings [dckiller51/bodymiscale](https://github.com/dckiller51/bodymiscale) ☆`358`
 - Syncs Xiaomi scale and Omron blood pressure to Connect [RobertWojtowicz/export2garmin](https://github.com/RobertWojtowicz/export2garmin) ☆`276`
 - BLE scale bridge to Connect, Strava, MQTT, and files [KristianP26/ble-scale-sync](https://github.com/KristianP26/ble-scale-sync) ☆`242`
 - Exports Mi Scale body composition to Connect [lswiderski/mi-scale-exporter](https://github.com/lswiderski/mi-scale-exporter) ☆`245`
@@ -161,14 +163,22 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - Private step tracker [sidhant947/Path](https://github.com/sidhant947/Path) ☆`61`
 ## Sports
 
+- Self-hosted trail database for hikes and rides [open-wanderer/wanderer](https://github.com/open-wanderer/wanderer) ☆`4,110`
 - Performance software for cyclists, runners, and coaches [GoldenCheetah/GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah) ☆`2,277`
 - Workout log with maps and statistics [jovandeginste/workout-tracker](https://github.com/jovandeginste/workout-tracker) ☆`1,256`
 - Log of runs, rides, and other outdoor activities [SamR1/FitTrackee](https://github.com/SamR1/FitTrackee) ☆`1,182`
 - Android run tracker [jonasoreland/runnerup](https://github.com/jonasoreland/runnerup) ☆`973`
 - Privacy-oriented outdoor tracker [timfraedrich/OutRun](https://github.com/timfraedrich/OutRun) ☆`887`
 - GPS track recorder for phone and watch [merlos/iOS-Open-GPX-Tracker](https://github.com/merlos/iOS-Open-GPX-Tracker) ☆`725`
+- Catalogs rock climbing routes [OpenBeta/open-tacos](https://github.com/OpenBeta/open-tacos) ☆`245`
+- Builds a route that covers every street [matejker/everystreet](https://github.com/matejker/everystreet) ☆`133`
 - Android running tracker with live map routes [sDevPrem/run-track](https://github.com/sDevPrem/run-track) ☆`101`
+- Shows hiking maps and GPX routes [Pygmalion69/OpenTopoMapViewer](https://github.com/Pygmalion69/OpenTopoMapViewer) ☆`69`
+- Searches Kilter and Tension board climbs [lemeryfertitta/Climbdex](https://github.com/lemeryfertitta/Climbdex) ☆`88`
 - Outdoor tracker with ANT+ and Bluetooth sensors [rainerblind/aTrainingTracker](https://github.com/rainerblind/aTrainingTracker) ☆`59`
+- Analyzes Garmin swim workouts from FIT files [PeterK-end/swim-data-analyser](https://github.com/PeterK-end/swim-data-analyser) ☆`58`
+- Climbing community site for routes and partners [oblyk/oblyk-app](https://github.com/oblyk/oblyk-app) ☆`52`
+- Times running races and records finish splits [PikaTimer/PikaTimer](https://github.com/PikaTimer/PikaTimer) ☆`54`
 
 
 ---
@@ -182,6 +192,7 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 1. Coaching platform with plans and exercises [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool) ☆`8,750`
 1. Tracks workouts, diet, and body weight [wger-project/wger](https://github.com/wger-project/wger) ☆`7,401`
 1. Personal running page from activity files [yihong0618/running_page](https://github.com/yihong0618/running_page) ☆`4,592`
+1. Self-hosted trail database for hikes and rides [open-wanderer/wanderer](https://github.com/open-wanderer/wanderer) ☆`4,110`
 1. Fetch Connect health data into InfluxDB and Grafana [arpanghosh8453/garmin-grafana](https://github.com/arpanghosh8453/garmin-grafana) ☆`3,581`
 1. Parse Connect, FIT, Fitbit, and MS Health into SQLite [tcgoetz/GarminDB](https://github.com/tcgoetz/GarminDB) ☆`3,375`
 1. Python 3 wrapper to read and write Garmin Connect [cyberjunky/python-garminconnect](https://github.com/cyberjunky/python-garminconnect) ☆`3,322`
@@ -201,7 +212,6 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 1. Log of runs, rides, and other outdoor activities [SamR1/FitTrackee](https://github.com/SamR1/FitTrackee) ☆`1,182`
 1. Local app for WHOOP and Polar Loop straps [OpenStrap/edge](https://github.com/OpenStrap/edge) ☆`1,089`
 1. Flutter client for wger workouts, weight, and diet [wger-project/flutter](https://github.com/wger-project/flutter) ☆`1,009`
-1. Android run tracker [jonasoreland/runnerup](https://github.com/jonasoreland/runnerup) ☆`973`
 
 
 
