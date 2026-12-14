@@ -27,6 +27,18 @@ categories:
         description: "Workout log for weightlifting"
       - url: https://github.com/msimms/OpenWorkoutTracker
         description: "Phone tracker for cycling, running, and strength"
+      - url: https://github.com/wger-project/flutter
+        description: "Flutter client for wger workouts, weight, and diet"
+      - url: https://github.com/aceberg/ExerciseDiary
+        description: "Self-hosted workout diary with a year graph"
+      - url: https://github.com/hasaneyldrm/logpress-public
+        description: "Plans workouts, logs sets, and scores training"
+      - url: https://github.com/karimknaebel/Iron
+        description: "Weightlifting workout tracker for iOS"
+      - url: https://github.com/Iamlooker/Kenko
+        description: "Workout journal with progressive overload plans"
+      - url: https://github.com/alessioGalatolo/PerfectGymCoach
+        description: "Gym tracker with Wear OS workouts"
 
   - name: Training Plans
     description: "Programs, progression, and interval timers"
@@ -37,6 +49,10 @@ categories:
         description: "Hypertrophy tracker with progressive overload"
       - url: https://github.com/a-mabe/OpenHIIT
         description: "HIIT and Tabata interval timer"
+      - url: https://github.com/timer-machine/timer-machine-android
+        description: "Customizable Android interval timer"
+      - url: https://github.com/blockbasti/just_another_workout_timer
+        description: "Workout timer with custom sets and speech"
 
   - name: Exercise Libraries
     description: "Exercise datasets, illustrations, and APIs"
@@ -87,9 +103,13 @@ categories:
         description: "Local mirror of Strava activities"
       - url: https://github.com/roznet/connectstats
         description: "Analyzes Garmin or Strava fitness data"
+      - url: https://github.com/ethanopp/fitly
+        description: "Self-hosted endurance analytics from Strava"
+      - url: https://github.com/grafana/strava-datasource
+        description: "Strava datasource for Grafana dashboards"
 
   - name: Nutrition
-    description: "Calorie, macro, and food logs"
+    description: "Calorie, macro, food, and fasting logs"
     repos:
       - url: https://github.com/simonoppowa/OpenNutriTracker
         description: "Private calorie tracker"
@@ -113,32 +133,94 @@ categories:
         description: "Offline calorie tracker with barcode scan"
       - url: https://github.com/LowCarbCheck/openplate
         description: "Self-hosted food logger"
+      - url: https://github.com/dylanleigh/PriceAndNutritionTrackingSystem
+        description: "Self-hosted nutrition and recipe analysis"
+      - url: https://github.com/xdpirate/calorific
+        description: "Self-hosted calorie tracker"
+      - url: https://github.com/Darkrock-Studios/FastTrack
+        description: "Intermittent fasting tracker"
 
   - name: Wearables
-    description: "Watch data, scales, and activity sync"
+    description: "Watch companions, platform bridges, and activity sync"
+    subcategories:
+      - name: Garmin
+        repos:
+          - url: https://github.com/arpanghosh8453/garmin-grafana
+            description: "Fetch Connect health data into InfluxDB and Grafana"
+          - url: https://github.com/tcgoetz/GarminDB
+            description: "Parse Connect, FIT, Fitbit, and MS Health into SQLite"
+          - url: https://github.com/cyberjunky/python-garminconnect
+            description: "Python 3 wrapper to read and write Garmin Connect"
+          - url: https://github.com/philosowaffle/peloton-to-garmin
+            description: "Convert Peloton workouts to FIT and upload"
+      - name: Amazfit/Zepp
+        repos:
+          - url: https://github.com/piggz/harbour-amazfish
+            description: "Amazfit companion for Sailfish OS"
+          - url: https://github.com/rolandsz/Mi-Fit-and-Zepp-workout-exporter
+            description: "Exports Mi Fit and Zepp workout data"
+          - url: https://github.com/ilyasaftr/better-mi-fitness-sync
+            description: "Syncs Mi Fitness data to Health Connect"
+          - url: https://github.com/sayed0am/unstrap
+            description: "Local companion for the Amazfit Helio Strap"
+      - name: Platforms
+        repos:
+          - url: https://github.com/the-momentum/open-wearables
+            description: "Unifies wearable health data behind one API"
+          - url: https://github.com/CTHRU/Hitrava
+            description: "Imports Huawei Health activities into Strava"
+          - url: https://github.com/pcolby/bipolar
+            description: "Exports Polar FlowSync data"
+          - url: https://github.com/OpenStrap/edge
+            description: "Local app for WHOOP and Polar Loop straps"
+          - url: https://github.com/ShuchirJ/HCGateway
+            description: "REST bridge over Android Health Connect"
+          - url: https://github.com/soma-intelligence/open-health-sync
+            description: "Self-hosted aggregator for health platforms"
+
+  - name: Heart Rate & Sensors
+    description: "Chest straps, heart-rate apps, and sensor bridges"
     repos:
-      - url: https://github.com/arpanghosh8453/garmin-grafana
-        description: "Fetch Connect health data into InfluxDB and Grafana"
-      - url: https://github.com/tcgoetz/GarminDB
-        description: "Parse Connect, FIT, Fitbit, and MS Health into SQLite"
-      - url: https://github.com/cyberjunky/python-garminconnect
-        description: "Python 3 wrapper to read and write Garmin Connect"
-      - url: https://github.com/the-momentum/open-wearables
-        description: "Unifies wearable health data behind one API"
-      - url: https://github.com/CTHRU/Hitrava
-        description: "Imports Huawei Health activities into Strava"
-      - url: https://github.com/philosowaffle/peloton-to-garmin
-        description: "Convert Peloton workouts to FIT and upload"
+      - url: https://github.com/kieranabrennan/every-breath-you-take
+        description: "HRV training with a Polar H10 strap"
+      - url: https://github.com/JanCBrammer/OpenHRV
+        description: "HRV biofeedback with ECG chest straps"
+      - url: https://github.com/Rexios80/hds_overlay
+        description: "Stream overlay for watch heart rate"
+      - url: https://github.com/XiaochangXu/HeartRateMonitor
+        description: "Shows live BLE heart-rate broadcasts"
+      - url: https://github.com/starryalley/CSC_BLE_Bridge
+        description: "Bridges ANT+ sensors to Bluetooth LE"
+
+  - name: Sleep & Recovery
+    description: "Sleep, readiness, strain, and recovery"
+    repos:
+      - url: https://github.com/0xCodez/pulsr
+        description: "Watch recovery, strain, and sleep"
+      - url: https://github.com/adidshaft/atria
+        description: "Local iPhone companion for a WHOOP 4.0 strap"
+      - url: https://github.com/Luraxx/pulse
+        description: "Readiness tracker for Fitbit Air data"
+
+  - name: Scales & Vitals
+    description: "Scales, body composition, and blood pressure"
+    repos:
+      - url: https://github.com/oliexdev/openScale
+        description: "Weight and body metrics with Bluetooth scales"
       - url: https://github.com/RobertWojtowicz/export2garmin
         description: "Syncs Xiaomi scale and Omron blood pressure to Connect"
       - url: https://github.com/lswiderski/mi-scale-exporter
         description: "Exports Mi Scale body composition to Connect"
       - url: https://github.com/KristianP26/ble-scale-sync
         description: "BLE scale bridge to Connect, Strava, MQTT, and files"
-      - url: https://github.com/piggz/harbour-amazfish
-        description: "Amazfit companion for Sailfish OS"
-      - url: https://github.com/pcolby/bipolar
-        description: "Exports Polar FlowSync data"
+      - url: https://github.com/jaroslawhartman/withings-sync
+        description: "Syncs Withings weight and blood pressure"
+      - url: https://github.com/AlexxIT/SmartScaleConnect
+        description: "Moves scale data between device ecosystems"
+      - url: https://github.com/dckiller51/bodymiscale
+        description: "Calculates body composition from scale readings"
+      - url: https://github.com/BrOrlandi/miscale-dashboard
+        description: "Live dashboard for Mi Scale 2 weigh-ins"
 
   - name: Coaching
     description: "Coaching platforms, AI coaches, and gym clubs"
@@ -163,14 +245,10 @@ categories:
         description: "Gym, studio, and club management"
 
   - name: Habits
-    description: "Weight, steps, sleep, and recovery"
+    description: "Weight and step logs"
     repos:
-      - url: https://github.com/oliexdev/openScale
-        description: "Weight and body metrics with Bluetooth scales"
       - url: https://github.com/QuantumPhysique/trale
         description: "Private body-weight diary"
-      - url: https://github.com/0xCodez/pulsr
-        description: "Watch recovery, strain, and sleep"
       - url: https://github.com/sidhant947/Path
         description: "Private step tracker"
 
@@ -195,3 +273,9 @@ categories:
         description: "Waterrower S4 and SmartRow data interface"
       - url: https://github.com/jflamy/owlcms4
         description: "Olympic weightlifting competition software"
+      - url: https://github.com/BenjaminCanape/RunFlutterRun
+        description: "Tracks running, walking, and cycling sessions"
+      - url: https://github.com/sDevPrem/run-track
+        description: "Android running tracker with live map routes"
+      - url: https://github.com/rainerblind/aTrainingTracker
+        description: "Outdoor tracker with ANT+ and Bluetooth sensors"
