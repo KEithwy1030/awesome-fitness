@@ -13,17 +13,31 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 
 **Daily process:** Merge community PRs -> Scan repos -> Filter stale projects -> Recalculate scores -> Rebuild list
 
-<details>
-<summary>Contents</summary>
 
-- [Fitness](#fitness)
 
-</details>
 
-## Fitness
 
-Fitness apps, workouts, wearables, and training tools.
 
----
 
-**Contributing:** Please read the [contribution guidelines](.github/CONTRIBUTING.md) before submitting a pull request. Edit `repositories.yaml` only. README.md is generated.
+
+
+## Related
+
+- [awesome-garmin](https://github.com/abordage/awesome-garmin) - Connect IQ watch faces, data fields, and gadgets
+- [awesome-indoor-cycling](https://github.com/abordage/awesome-indoor-cycling) - Smart trainers, FTMS stacks, and virtual rides
+
+## Contributing
+
+Please see [CONTRIBUTING](.github/CONTRIBUTING.md) for details.
+
+## Feedback
+
+Found something wrong? Open an issue or submit a pull request - contributions are welcome!
+
+## Credits
+
+- [All Contributors](https://github.com/abordage/awesome-fitness/graphs/contributors)
+
+## License
+
+The MIT License (MIT). Please see [License File](LICENSE) for more information.
