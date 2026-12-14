@@ -39,6 +39,8 @@ categories:
         description: "Workout journal with progressive overload plans"
       - url: https://github.com/alessioGalatolo/PerfectGymCoach
         description: "Gym tracker with Wear OS workouts"
+      - url: https://github.com/Townzc/liftcut-tracker
+        description: "Logs workouts, meals, and body trends"
 
   - name: Training Plans
     description: "Programs, progression, and interval timers"
@@ -107,6 +109,8 @@ categories:
         description: "Self-hosted endurance analytics from Strava"
       - url: https://github.com/grafana/strava-datasource
         description: "Strava datasource for Grafana dashboards"
+      - url: https://github.com/flopp/GpxTrackPoster
+        description: "Makes a poster from GPX tracks"
 
   - name: Nutrition
     description: "Calorie, macro, food, and fasting logs"
@@ -177,6 +181,8 @@ categories:
             description: "REST bridge over Android Health Connect"
           - url: https://github.com/soma-intelligence/open-health-sync
             description: "Self-hosted aggregator for health platforms"
+          - url: https://github.com/owen282000/life-dashboard-companion-app
+            description: "Exports Health Connect data to a webhook"
 
   - name: Heart Rate & Sensors
     description: "Chest straps, heart-rate apps, and sensor bridges"
@@ -279,3 +285,21 @@ categories:
         description: "Android running tracker with live map routes"
       - url: https://github.com/rainerblind/aTrainingTracker
         description: "Outdoor tracker with ANT+ and Bluetooth sensors"
+      - url: https://github.com/OpenBeta/open-tacos
+        description: "Catalogs rock climbing routes"
+      - url: https://github.com/lemeryfertitta/Climbdex
+        description: "Searches Kilter and Tension board climbs"
+      - url: https://github.com/oblyk/oblyk-app
+        description: "Climbing community site for routes and partners"
+      - url: https://github.com/open-wanderer/wanderer
+        description: "Self-hosted trail database for hikes and rides"
+      - url: https://github.com/Pygmalion69/OpenTopoMapViewer
+        description: "Shows hiking maps and GPX routes"
+      - url: https://github.com/matejker/everystreet
+        description: "Builds a route that covers every street"
+      - url: https://github.com/PeterK-end/swim-data-analyser
+        description: "Analyzes Garmin swim workouts from FIT files"
+      - url: https://github.com/sargant/dfyb.run
+        description: "Puts a parkrun barcode on iPhone and Watch"
+      - url: https://github.com/PikaTimer/PikaTimer
+        description: "Times running races and records finish splits"
