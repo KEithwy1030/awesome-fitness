@@ -126,6 +126,7 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - REST bridge over Android Health Connect [ShuchirJ/HCGateway](https://github.com/ShuchirJ/HCGateway) ☆`421`
 - Exports Health Connect data to a webhook [owen282000/life-dashboard-companion-app](https://github.com/owen282000/life-dashboard-companion-app) ☆`142`
 - Self-hosted aggregator for health platforms [soma-intelligence/open-health-sync](https://github.com/soma-intelligence/open-health-sync) ☆`92`
+- [Gymfuse](https://gymfuse.app) - Bridges Bluetooth FTMS gym equipment (treadmills, bikes, rowers) to Strava, Garmin Connect, Zwift, and Apple Health. Desktop app for macOS and Windows.
 ## Heart Rate & Sensors
 
 - Shows live BLE heart-rate broadcasts [XiaochangXu/HeartRateMonitor](https://github.com/XiaochangXu/HeartRateMonitor) ☆`237`
