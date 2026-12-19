@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-fitness?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-117-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-fitness?color=blue)](https://github.com/abordage/awesome-fitness/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-143,057-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-143,058-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-fitness)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -122,7 +122,7 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 <a id="wearables--apple"></a>
 **Apple**
 
-- Queries a Health CSV export over MCP [neiltron/apple-health-mcp](https://github.com/neiltron/apple-health-mcp) ☆`582`
+- Queries a Health CSV export over MCP [neiltron/apple-health-mcp](https://github.com/neiltron/apple-health-mcp) ☆`583`
 - Stores Health Auto Export uploads for dashboards [irvinlim/apple-health-ingester](https://github.com/irvinlim/apple-health-ingester) ☆`117`
 - Parses and plots Apple Health export metrics [alxdrcirilo/apple-health-parser](https://github.com/alxdrcirilo/apple-health-parser) ☆`105`
 - Builds a local dashboard from Health and Whoop exports [sandseb123/Leo-Health-Core](https://github.com/sandseb123/Leo-Health-Core) ☆`96`
@@ -184,7 +184,7 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - Privacy-oriented outdoor tracker [timfraedrich/OutRun](https://github.com/timfraedrich/OutRun) ☆`886`
 - GPS track recorder for phone and watch [merlos/iOS-Open-GPX-Tracker](https://github.com/merlos/iOS-Open-GPX-Tracker) ☆`726`
 - Catalogs rock climbing routes [OpenBeta/open-tacos](https://github.com/OpenBeta/open-tacos) ☆`247`
-- IPhone cycling tracker that saves rides to Apple Health [AnthonyH93/GoCycling](https://github.com/AnthonyH93/GoCycling) ☆`216`
+- iPhone cycling tracker that saves rides to Apple Health [AnthonyH93/GoCycling](https://github.com/AnthonyH93/GoCycling) ☆`216`
 - Builds a route that covers every street [matejker/everystreet](https://github.com/matejker/everystreet) ☆`133`
 - Android running tracker with live map routes [sDevPrem/run-track](https://github.com/sDevPrem/run-track) ☆`101`
 - Shows hiking maps and GPX routes [Pygmalion69/OpenTopoMapViewer](https://github.com/Pygmalion69/OpenTopoMapViewer) ☆`69`
