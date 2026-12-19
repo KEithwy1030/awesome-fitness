@@ -143,6 +143,8 @@ categories:
         description: "Self-hosted calorie tracker"
       - url: https://github.com/Darkrock-Studios/FastTrack
         description: "Intermittent fasting tracker"
+      - url: https://github.com/healthvietnam/healthvietnam.com
+        description: "Computes WHO Asia-Pacific BMI, TDEE, and daily macros"
 
   - name: Wearables
     description: "Watch companions, platform bridges, and activity sync"
