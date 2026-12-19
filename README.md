@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-fitness?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-108-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-117-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-fitness?color=blue)](https://github.com/abordage/awesome-fitness/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-141,662-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-143,057-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-fitness)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -24,6 +24,7 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - [Wearables](#wearables)
   - [Garmin](#wearables--garmin)
   - [Amazfit/Zepp](#wearables--amazfitzepp)
+  - [Apple](#wearables--apple)
   - [Platforms](#wearables--platforms)
 - [Heart Rate & Sensors](#heart-rate--sensors)
 - [Sleep & Recovery](#sleep--recovery)
@@ -83,6 +84,7 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - Combines Garmin, Suunto, Coros, and Wahoo exports [jimmykane/quantified-self](https://github.com/jimmykane/quantified-self) ☆`251`
 - Strava datasource for Grafana dashboards [grafana/strava-datasource](https://github.com/grafana/strava-datasource) ☆`224`
 - Local mirror of Strava activities [liskin/strava-offline](https://github.com/liskin/strava-offline) ☆`102`
+- Builds health and training reports from a Health export [RuochenLyu/apple-health-analyst](https://github.com/RuochenLyu/apple-health-analyst) ☆`65`
 ## Nutrition
 
 - Private calorie tracker [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) ☆`3,250`
@@ -114,8 +116,19 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 
 - Exports Mi Fit and Zepp workout data [rolandsz/Mi-Fit-and-Zepp-workout-exporter](https://github.com/rolandsz/Mi-Fit-and-Zepp-workout-exporter) ☆`221`
 - Amazfit companion for Sailfish OS [piggz/harbour-amazfish](https://github.com/piggz/harbour-amazfish) ☆`137`
-- Syncs Mi Fitness data to Health Connect [ilyasaftr/better-mi-fitness-sync](https://github.com/ilyasaftr/better-mi-fitness-sync) ☆`93`
+- Syncs Mi Fitness to Health Connect and Apple Health [ilyasaftr/better-mi-fitness-sync](https://github.com/ilyasaftr/better-mi-fitness-sync) ☆`93`
 - Local companion for the Amazfit Helio Strap [sayed0am/unstrap](https://github.com/sayed0am/unstrap) ☆`62`
+
+<a id="wearables--apple"></a>
+**Apple**
+
+- Queries a Health CSV export over MCP [neiltron/apple-health-mcp](https://github.com/neiltron/apple-health-mcp) ☆`582`
+- Stores Health Auto Export uploads for dashboards [irvinlim/apple-health-ingester](https://github.com/irvinlim/apple-health-ingester) ☆`117`
+- Parses and plots Apple Health export metrics [alxdrcirilo/apple-health-parser](https://github.com/alxdrcirilo/apple-health-parser) ☆`105`
+- Builds a local dashboard from Health and Whoop exports [sandseb123/Leo-Health-Core](https://github.com/sandseb123/Leo-Health-Core) ☆`96`
+- Extracts an Apple Health export into CSV files [leecdiang/Apple-Health-Pro](https://github.com/leecdiang/Apple-Health-Pro) ☆`89`
+- Parses Health exports into local SQLite [BRO3886/healthsync](https://github.com/BRO3886/healthsync) ☆`74`
+- Syncs Apple Health to a computer for local queries [roian6/apple-health-ai-bridge](https://github.com/roian6/apple-health-ai-bridge) ☆`51`
 
 <a id="wearables--platforms"></a>
 **Platforms**
@@ -171,6 +184,7 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - Privacy-oriented outdoor tracker [timfraedrich/OutRun](https://github.com/timfraedrich/OutRun) ☆`886`
 - GPS track recorder for phone and watch [merlos/iOS-Open-GPX-Tracker](https://github.com/merlos/iOS-Open-GPX-Tracker) ☆`726`
 - Catalogs rock climbing routes [OpenBeta/open-tacos](https://github.com/OpenBeta/open-tacos) ☆`247`
+- IPhone cycling tracker that saves rides to Apple Health [AnthonyH93/GoCycling](https://github.com/AnthonyH93/GoCycling) ☆`216`
 - Builds a route that covers every street [matejker/everystreet](https://github.com/matejker/everystreet) ☆`133`
 - Android running tracker with live map routes [sDevPrem/run-track](https://github.com/sDevPrem/run-track) ☆`101`
 - Shows hiking maps and GPX routes [Pygmalion69/OpenTopoMapViewer](https://github.com/Pygmalion69/OpenTopoMapViewer) ☆`69`
