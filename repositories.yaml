@@ -111,6 +111,8 @@ categories:
         description: "Strava datasource for Grafana dashboards"
       - url: https://github.com/flopp/GpxTrackPoster
         description: "Makes a poster from GPX tracks"
+      - url: https://github.com/RuochenLyu/apple-health-analyst
+        description: "Builds health and training reports from a Health export"
 
   - name: Nutrition
     description: "Calorie, macro, food, and fasting logs"
@@ -166,9 +168,27 @@ categories:
           - url: https://github.com/rolandsz/Mi-Fit-and-Zepp-workout-exporter
             description: "Exports Mi Fit and Zepp workout data"
           - url: https://github.com/ilyasaftr/better-mi-fitness-sync
-            description: "Syncs Mi Fitness data to Health Connect"
+            description: "Syncs Mi Fitness to Health Connect and Apple Health"
           - url: https://github.com/sayed0am/unstrap
             description: "Local companion for the Amazfit Helio Strap"
+      - name: Apple
+        repos:
+          - url: https://github.com/neiltron/apple-health-mcp
+            description: "Queries a Health CSV export over MCP"
+          - url: https://github.com/dogsheep/healthkit-to-sqlite
+            description: "Converts a Health export zip into SQLite"
+          - url: https://github.com/irvinlim/apple-health-ingester
+            description: "Stores Health Auto Export uploads for dashboards"
+          - url: https://github.com/alxdrcirilo/apple-health-parser
+            description: "Parses and plots Apple Health export metrics"
+          - url: https://github.com/sandseb123/Leo-Health-Core
+            description: "Builds a local dashboard from Health and Whoop exports"
+          - url: https://github.com/leecdiang/Apple-Health-Pro
+            description: "Extracts an Apple Health export into CSV files"
+          - url: https://github.com/BRO3886/healthsync
+            description: "Parses Health exports into local SQLite"
+          - url: https://github.com/roian6/apple-health-ai-bridge
+            description: "Syncs Apple Health to a computer for local queries"
       - name: Platforms
         repos:
           - url: https://github.com/the-momentum/open-wearables
@@ -305,3 +325,5 @@ categories:
         description: "Puts a parkrun barcode on iPhone and Watch"
       - url: https://github.com/PikaTimer/PikaTimer
         description: "Times running races and records finish splits"
+      - url: https://github.com/AnthonyH93/GoCycling
+        description: "iPhone cycling tracker that saves rides to Apple Health"
